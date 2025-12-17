@@ -1,0 +1,103 @@
+<!doctype html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Otro Rollo</title>
+
+	<link href="css/framework7.bundle.min.css" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+	<link href="css/miestilo.css" rel="stylesheet">
+</head>
+
+<body>
+	<div id="app">
+
+		<!-- PANEL LATERAL -->
+		<section class="panel panel-left panel-cover">
+			<div class="block-title">
+				<h3 style="color: blue;">Menu</h3>
+			</div>
+
+			<div class="block">
+				<div class="list links-list">
+					<ul>
+						<li><a href="/home/" class="panel-close">Inicio</a></li>
+						<li><a href="/about/">¿Quienes somos?</a></li>
+						<li><a href="/menu/" class="panel-close">Menú</a></li>
+						<li><a href="/pedidos/">Carrito</a></li>
+					</ul>
+
+					<!-- BOTÓN INICIAR SESIÓN -->
+					<div class="block">
+						<p class="row">
+							<a href="/login/"
+								class="col button button-raised button-fill button-round color-orange text-color-white panel-close">
+								Iniciar Sesión
+							</a>
+						</p>
+					</div>
+
+					<!-- BOTÓN REGISTRAR -->
+					<div class="block">
+						<p class="row">
+							<a href="/login/"
+								class="col button button-raised button-fill button-round color-orange text-color-white panel-close">
+								Regístrate
+							</a>
+						</p>
+					</div>
+
+				</div>
+			</div>
+		</section>
+
+		<!-- CONTENIDO PRINCIPAL -->
+		<div class="view view-main view-init">
+
+			<section data-name="home" class="page">
+
+				<!-- NAVBAR -->
+				<nav class="navbar" style="color:#F2A23A;">
+					<div class="navbar-bg" style="background-color:#F2A23A;"></div>
+					<div class="navbar-inner">
+						<div class="left">
+							<a href="#" class="link panel-open" style="color:white;" data-panel="left">
+								<i class="material-icons">menu</i>
+							</a>
+						</div>
+
+						<div class="title">
+							<img src="img/otrorollo-logo.png" alt="Otro Rollo" class="logo-nav">
+						</div>
+					</div>
+				</nav>
+
+				<div class="page-content hero-page">
+					<div class="hero">
+						<img src="img/hero-bienvenida.png" alt="Hero bienvenida" class="hero-img">
+
+						<a href="/menu/" class="button button-fill button-round hero-btn">
+							COMENZAR
+						</a>
+					</div>
+				</div>
+
+
+				<div class="toolbar toolbar-bottom" style="background-color:#2F5F88;">
+					<div class="toolbar-inner">
+						<a href="/home/" class="link" style="color:white;"><i class="material-icons">home</i></a>
+						<a href="/pedidos/" class="link" style="color:white;"><i
+								class="material-icons">shopping_cart_checkout</i></a>
+					</div>
+				</div>
+
+			</section>
+		</div>
+
+		<script src="js/framework7.bundle.min.js"></script>
+		<script src="js/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-20">
+  <title>Sushi Especial Roll - Otro Rollo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fbb830;
+    }
+    .navbar {
+      position: relative;
+      width: 100%;
+      min-height: 56px;
+    }
+    .navbar-bg {
+      background-color: #F2A23A;
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      left: 0; top: 0;
+      z-index: 0;
+    }
+    .navbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 56px;
+      z-index: 2;
+      position: relative;
+      padding: 0 16px;
+    }
+    .navbar .left, .navbar .right {
+      flex: 0 0 44px;
+      display: flex;
+      align-items: center;
+      min-width: 44px;
+      justify-content: center;
+    }
+    .navbar .title {
+      flex: 1 1 auto;
+      text-align: center;
+      color: #fff;
+      font-size: 1.6em;
+      font-weight: bold;
+      letter-spacing: 0.07em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .logo-nav {
+      height: 115px;
+      margin-top: 0;
+      vertical-align: middle;
+    }
+    .page-content {
+      padding: 0;
+      background: #fbb830;
+    }
+    @media(max-width:500px){
+      .logo-nav{ height:30px;}
+      .navbar-inner {height:48px;}
+    }
+    /* Opcional: botón cantidad y otros pequeños detalles */
+    .cantidad-selector {
+      display:flex;
+      align-items:center;
+      border:1px solid #ddd;
+      border-radius:20px;
+      width:120px;
+      justify-content:space-between;
+      padding:5px 10px;
+      background: #fff;
+      margin: 0 auto 0 0;
+    }
+    .cantidad-selector button {
+      border:none;
+      background:none;
+      font-size:1.2em;
+      width:28px;
+      color:#F2A23A;
+      cursor:pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="page" data-name="detalle-sushi-especial"
+      style="background-image: url('img/fondo_menu.png'); background-size: cover; background-position: center; background-attachment: fixed;">
+
+
+    <nav class="navbar" style="color:#fff;">
+      <div class="navbar-bg" style="background-color:#F2A23A;"></div>
+      <div class="navbar-inner">
+        <div class="left">
+         <a href="#" class="link panel-open" style="color:white;" data-panel="left">
+            <i class="material-icons">menu</i>
+          </a>
+        </div>
+        <div class="title">
+          <img src="img/otrorollo-logo.png" alt="OTRO ROLLO" class="logo-nav">
+        </div>
+        <div class="right"></div>
+      </div>
+    </nav>
+
+    <div class="page-content">
+
+      <div style="text-align:center; padding:20px 20px 10px 20px;">
+        <h2 style="color:#b36b00; font-weight:bold; margin:0;">
+          SUSHI ESPECIAL ROLL
+        </h2>
+      </div>
+
+      <div style="text-align:center;">
+        <img src="img/sushi_detalle.png" 
+             alt="Sushi Especial Roll"
+             style="width: 100%; max-width:650px;">
+      </div>
+
+      <div style="
+        background-color:#fff;
+        border-top-left-radius:40px;
+        border-top-right-radius:40px;
+        margin-top:-30px;
+        padding:15px;
+      ">
+        <h4 style="color:#ff9800;">DESCRIPCIÓN</h4>
+        <p style="font-size:14px; color:#555;">
+          Roll elaborado con láminas de salmón fresco que envuelven un
+          centro cremoso de aguacate y pepino crujiente.
+          Cada pieza combina suavidad y frescura en un bocado equilibrado,
+          acompañado por la salsa especial de la casa que aporta notas
+          delicadas y un final elegante. Ideal para quienes buscan un roll
+          refinado, fresco y visualmente irresistible.
+        </p>
+
+        <div class="row align-items-center" style="margin-top:20px; display:flex; flex-wrap:wrap;">
+          <div class="col-50" style="flex:1;">
+            <div class="cantidad-selector">
+              <button type="button" id="btn-menos">-</button>
+              <strong id="cantidad">2</strong>
+              <button type="button" id="btn-mas">+</button>
+            </div>
+          </div>
+          <div class="col-50" style="text-align:right; flex:1;">
+            <h2 style="color:#ff9800; font-weight:bold;">
+              L 189
+            </h2>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Lógica para el selector de cantidad
+    document.addEventListener('DOMContentLoaded', function () {
+      var cantidad = 2;
+      var cantidadSpan = document.getElementById('cantidad');
+      document.getElementById('btn-menos').onclick = function () {
+        if (cantidad > 1) cantidad--;
+        cantidadSpan.textContent = cantidad;
+      }
+      document.getElementById('btn-mas').onclick = function () {
+        cantidad++;
+        cantidadSpan.textContent = cantidad;
+      }
+    });
+  </script>
+
+  <div class="toolbar toolbar-bottom" style="background-color:#2F5F88;">
+        <div class="toolbar-inner">
+            <a href="/home/" class="link" style="color:white;"><i class="material-icons">home</i></a>
+            <a href="/pedidos/" class="link" style="color:white;"><i
+                    class="material-icons">shopping_cart_checkout</i></a>
+        </div>
+    </div>
+</body>
+</html>
